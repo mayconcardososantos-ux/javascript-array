@@ -1,4 +1,7 @@
-const alunos = ["Ana", Marcos", maria", "Mauro",];
+const alunos = ["Ana", "Marcos","Maria","Mauro",];
 const medias = [7, 4.5, 8, 7.5];
 
-const reprovados = alunos.filtre()
+const reprovados = alunos.filter((alunos, indice) => {
+return medias[indice] < 7
+});
+console.log(reprovados);
